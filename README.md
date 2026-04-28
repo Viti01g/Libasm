@@ -1,5 +1,7 @@
 # libasm - Assembly Library
 
+![42 Proyect](https://cdn.tokyotechlab.com/Blog/Blog%202024/Blog%20T7/ngon_ngu_lap_trinh_assembly_964e6a3fe1.webp)
+
 Proyecto de 42 que implementa funciones de la biblioteca estándar de C en lenguaje ensamblador ARM64 para macOS (Apple Silicon).
 
 ## 📋 Descripción
